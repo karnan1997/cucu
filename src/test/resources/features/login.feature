@@ -1,4 +1,4 @@
-Feature: Login functionalityu of sauce Demo website
+Feature: Login functionality3 of sauce Demo website
 Scenario: Login using correct username and password
 Given The website is loaded
 When user types username and password
